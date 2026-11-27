@@ -22,7 +22,6 @@
 - [📁 Project Structure](#-project-structure)
 - [💻 VS Code Setup Guide](#-vs-code-setup-guide)
 - [🚀 Beginner Step-by-Step Guide (From Scratch on PC)](#-beginner-step-by-step-guide-from-scratch-on-pc)
-- [📱 Expected Results & Screenshots](#-expected-results--screenshots)
 - [🛠️ Troubleshooting](#️-troubleshooting)
 
 ---
@@ -256,23 +255,6 @@ Scan the QR code in the terminal with **Expo Go**.
 
 #### Option C: Open in Android Emulator (PC)
 Start your Android Virtual Device in Android Studio, then run `npx expo start -c` and press **`a`** in the terminal.
-
----
-
-## 📱 Expected Results & Screenshots
-
-When running the app, you can test the complete user journey across all 6 screens:
-
-| Screen | What You Should See & Test | Screenshot Preview |
-| :--- | :--- | :--- |
-| **1. Login Screen** | Brand badge (`INCREMENT`), pre-filled demo credentials, and **Sign In (Demo)** button. | *Add `login.png` or capture from `localhost:8081`* |
-| **2. Journal Screen** | Dark summary card (`Strength & Hypertrophy`), filter pills (`All`, `Legs`, `Arms`), and exercise cards. | *Add `journal.png` or capture from `localhost:8081`* |
-| **3. Exercise Details** | Tapping any exercise opens its details, target sets/reps, interactive set checkboxes, and **Form Cue**. | *Add `details.png` or capture from `localhost:8081`* |
-| **4. Routines Screen** | Bottom tab **My Routines** displaying structured workout splits with duration & level tags. | *Add `routines.png` or capture from `localhost:8081`* |
-| **5. Drawer & Settings** | Top-left menu icon opens the **Drawer**; tapping **Settings** shows interactive `Switch` toggles. | *Add `settings.png` or capture from `localhost:8081`* |
-| **6. Profile Screen** | Bottom tab **Profile** showing athlete stats (`28 Workouts`, `6 d Streak`) and **Sign Out** button. | *Add `profile.png` or capture from `localhost:8081`* |
-
-> **How to add your own screenshots**: Run `npx expo start --web -c`, press `F12` in Chrome/Edge and toggle the **Device Toolbar** (`Ctrl + Shift + M`) to preview in mobile size (e.g., iPhone 14 / Pixel 7), save screenshots into `docs/screenshots/`, and link them in the table above using `![Login](docs/screenshots/login.png)`.
 
 ---
 
